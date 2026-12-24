@@ -1,0 +1,6 @@
+{
+  "name": "DBA ScriptManager",
+  "description": "Système de centralisation, de versioning et de recherche de scripts pour les équipes DBA (Oracle, SQL Server, PostgreSQL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
